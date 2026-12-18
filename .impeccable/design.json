@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T10:18:41.473361+00:00",
+  "title": "Design System: Stellora — Faedra",
+  "extensions": {
+    "shadows": [
+      {
+        "name": "panel",
+        "value": "0 4px 15px #51291b08",
+        "purpose": "Faedra light panels"
+      },
+      {
+        "name": "dialog",
+        "value": "0 18px 48px #51291b23",
+        "purpose": "Focused forms and confirmations"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-sidebar",
+        "value": "1100px"
+      },
+      {
+        "name": "tablet",
+        "value": "800px"
+      },
+      {
+        "name": "phone",
+        "value": "620px"
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-border",
+        "value": "border-color .16s",
+        "purpose": "Focus/hover feedback without low-contrast theme transitions"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "One explicit primary action per task",
+      "html": "<button class=\"primary\">Tạo gia đình</button>",
+      "css": ".primary{font:600 13px Arial,sans-serif;min-height:42px;padding:8px 12px;border:1px solid #a32c24;border-radius:10px;background:#a32c24;color:#fffaf1}.primary:focus-visible{outline:2px solid #a32c24;outline-offset:3px}"
+    },
+    {
+      "name": "Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Faedra warm input boundary",
+      "html": "<label>Email<input type=\"email\" placeholder=\"Email của thành viên\"></label>",
+      "css": "label{display:grid;gap:6px;font:13px Arial,sans-serif;color:#352722}input{min-height:42px;padding:8px 12px;border:1px solid #b9a597;border-radius:10px;background:#fffdfa;color:#352722}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Stellora within the Faedra family",
+    "overview": "Use Faedra/Perlora tokens, local Lexend, restrained warm surfaces and explicit task states. Preserve Stellora logo and consent boundaries.",
+    "keyCharacteristics": [
+      "Ivory/vermilion heritage palette",
+      "Lexend controls and Georgia page headings",
+      "Clear mobile records and privacy switches"
+    ],
+    "rules": [
+      {
+        "name": "Visual authority",
+        "body": "Faedra/Perlora styling overrides the archived initial HTML.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Preserve the Stellora logo",
+      "Use explicit confirmation labels"
+    ],
+    "donts": [
+      "Expose raw auth identifiers as primary UI",
+      "Automatically enable history consent"
+    ]
+  }
+}

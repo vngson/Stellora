@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+.gradle/
+**/build/
+local.properties
+*.jks
+*.keystore
+.playwright/
+test-results/
+.next-test/
+playwright-report/

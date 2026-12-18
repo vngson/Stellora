@@ -1,0 +1,149 @@
+{
+  "checks": [
+    {
+      "size": "desktop",
+      "screen": "Quản lý tài khoản",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "desktop",
+      "screen": "Gia đình",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "desktop",
+      "screen": "Thiết bị",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "desktop",
+      "screen": "Thông báo",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "desktop",
+      "screen": "Cài đặt",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "desktop",
+      "screen": "Nhật ký quản trị",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "desktop",
+      "screen": "Lịch sử",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "desktop",
+      "screen": "Bản đồ",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "tablet",
+      "screen": "Quản lý tài khoản",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "tablet",
+      "screen": "Gia đình",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "tablet",
+      "screen": "Thiết bị",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "tablet",
+      "screen": "Thông báo",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "tablet",
+      "screen": "Cài đặt",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "tablet",
+      "screen": "Nhật ký quản trị",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "tablet",
+      "screen": "Lịch sử",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "tablet",
+      "screen": "Bản đồ",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "mobile",
+      "screen": "Quản lý tài khoản",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "mobile",
+      "screen": "Gia đình",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "mobile",
+      "screen": "Thiết bị",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "mobile",
+      "screen": "Thông báo",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "mobile",
+      "screen": "Cài đặt",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "mobile",
+      "screen": "Nhật ký quản trị",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "mobile",
+      "screen": "Lịch sử",
+      "overflow": false,
+      "unnamedButtons": 0
+    },
+    {
+      "size": "mobile",
+      "screen": "Bản đồ",
+      "overflow": false,
+      "unnamedButtons": 0
+    }
+  ],
+  "errors": []
+}
